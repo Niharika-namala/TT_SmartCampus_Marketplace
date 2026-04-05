@@ -1,0 +1,11 @@
+com\marketplace\backend\controller\AiChatController.class
+com\marketplace\backend\security\JwtAuthenticationFilter.class
+com\marketplace\backend\model\User.class
+com\marketplace\backend\security\SecurityConfig.class
+com\marketplace\backend\security\UserDetailsServiceImpl.class
+com\marketplace\backend\repository\UserRepository.class
+com\marketplace\backend\BackendApplication.class
+com\marketplace\backend\model\User$Role.class
+com\marketplace\backend\security\UserDetailsImpl.class
+com\marketplace\backend\security\JwtUtils.class
+com\marketplace\backend\controller\AuthController.class
